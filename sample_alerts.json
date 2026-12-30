@@ -1,0 +1,5 @@
+[
+  {"id": "A-1001", "rule": "Encoded PowerShell", "host": "WS-042", "indicator": "203.0.113.45"},
+  {"id": "A-1002", "rule": "Suspicious DNS", "host": "SRV-07", "indicator": "bad-example.test"},
+  {"id": "A-1003", "rule": "Failed logon burst", "host": "DC-01", "indicator": "198.51.100.10"}
+]

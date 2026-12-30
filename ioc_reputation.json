@@ -1,0 +1,4 @@
+{
+  "203.0.113.45": {"verdict": "malicious", "source": "sample-feed"},
+  "bad-example.test": {"verdict": "suspicious", "source": "sample-feed"}
+}
